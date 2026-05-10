@@ -1,0 +1,161 @@
+* {
+  text-transform: capitalize;
+}
+
+
+
+body{
+  margin: 0;
+  padding: 0;
+ background-color: black;
+}
+
+.container {
+  
+  background-color: #141414;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+   animation: slideIn 1s ease-in-out 1;
+}
+
+#logo a {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 32px;
+   font-weight: bolder;
+  color: #e50914;
+  letter-spacing: 2px;
+  animation: slideIn 1s ease-in-out 1;
+  text-decoration: none;
+  
+}
+
+@keyframes slideIn{
+  from{
+    transform: translateX(-200px);
+    opacity: 0;
+  }
+  to{
+    transform: translateX(0); 
+    opacity: 1;
+  }
+}
+
+a {
+  transition: transform 0.1s ease-in-out;
+}
+
+a:hover {
+  transform: scale(1.03);
+}
+
+
+.ele  a {
+  text-decoration: none;
+    font-size: 20px;
+    font-weight: 500;
+  color: blue;
+}
+
+
+
+
+#searchpk{
+
+     width: 280px;
+    height: 45px;
+    padding: 0 20px;
+    background-color: #111111;
+    border: 1px solid #2a2a2a;
+    border-radius: 10px 0 0 10px;   
+    color: white;
+    outline: none;
+    font-size: 18px;
+}
+
+#search {
+   height: 30px;
+   width: 80px;
+   background-color: #e50914;
+   border:  3px solid red;
+   border-radius: 5px;
+   color: white;
+   font-size: 18px;
+    font-weight: 600;
+}
+
+#search:active {
+  background-color: gray;
+  border: gray;
+}
+
+.banner1 {
+  width: 1520px;
+  height: 400px;
+  background-image: url(https://cdn.marvel.com/content/2x/005smp_com_mas_mob_03_3.jpg);
+  background-size: cover;
+  background-position: center;
+  animation: change 3s ease-in-out 1;
+}
+
+@keyframes change {
+  from { 
+    transform: translateX(-200px);  
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+
+.containert {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  color: white;
+
+}
+
+.card{
+    border: 2px solid white;
+    border-radius: 4px;
+    text-align: center;
+    width: 200px;
+    gap: 5px;
+    padding: 10px;
+
+    transition: transform 0.1s  ease-in-out;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+
+
+
+.card img{
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.buytp {
+  background-color: #111111;
+  color: white;
+
+}
+
+#head {
+  color: white;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: bolder;
+  font-size: 40px;
+  text-align: start;
+}
+
+
+
+
+
+
