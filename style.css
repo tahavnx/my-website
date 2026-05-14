@@ -30,16 +30,7 @@ body{
   
 }
 
-@keyframes slideIn{
-  from{
-    transform: translateX(-200px);
-    opacity: 0;
-  }
-  to{
-    transform: translateX(0); 
-    opacity: 1;
-  }
-}
+
 
 a {
   transition: transform 0.1s ease-in-out;
@@ -56,8 +47,6 @@ a:hover {
     font-weight: 500;
   color: blue;
 }
-
-
 
 
 #searchpk{
@@ -113,22 +102,24 @@ a:hover {
   gap: 4px;
   flex-wrap: wrap;
   color: white;
-
+  animation: card 1s ease-in-out 1;
 }
+
 
 .card{
     border: 2px solid white;
     border-radius: 4px;
     text-align: center;
-    width: 200px;
-    gap: 5px;
+    width: 190px;
+    
     padding: 10px;
+   
 
-    transition: transform 0.1s  ease-in-out;
 }
 
+
 .card:hover {
-  transform: scale(1.05);
+  transform: scale(1.05); 
 }
 
 
@@ -142,11 +133,10 @@ a:hover {
 
 .buytp {
   background-color: #111111;
-  color: white;
-
+  color: white
 }
 
-#head {
+.head {
   color: white;
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
   font-weight: bolder;
@@ -155,7 +145,17 @@ a:hover {
 }
 
 
-
+@keyframes slideIn {
+  from{
+    transform: translateX(-200px);
+    opacity: 0;
+  }
+  to{
+    transform: translateX(0); 
+    opacity: 1;
+   
+  }
+}
 
 
 
